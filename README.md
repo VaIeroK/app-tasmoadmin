@@ -3,7 +3,7 @@
 > Fork of [hassio-addons/app-tasmoadmin](https://github.com/hassio-addons/app-tasmoadmin)
 > adding **sidebar (ingress) support** and **automatic OTA configuration**.
 > Install: *Settings → Apps → App store → ⋮ → Repositories* and add
-> `https://github.com/Coster/app-tasmoadmin`. See
+> `https://github.com/VaIeroK/app-tasmoadmin`. See
 > [DOCS.md](tasmoadmin/DOCS.md) for details.
 
 [![GitHub Release][releases-shield]][releases]

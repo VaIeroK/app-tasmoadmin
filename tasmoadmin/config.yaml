@@ -3,7 +3,7 @@ name: TasmoAdmin (Ingress)
 version: 0.34.1-ingress.1
 slug: sonweb
 description: Centrally manage and OTA-update all your Tasmota devices (sidebar/ingress fork)
-url: https://github.com/Coster/app-tasmoadmin
+url: https://github.com/VaIeroK/app-tasmoadmin
 webui: "[PROTO:ssl]://[HOST]:[PORT:9541]"
 startup: application
 boot: auto
